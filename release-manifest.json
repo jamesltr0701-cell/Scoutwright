@@ -1,0 +1,19 @@
+{
+  "name": "Scoutwright",
+  "version": "1.0.0",
+  "skill": "skill/scoutwright",
+  "files_sha256": {
+    ".gitignore": "53f0c100a33a56ebada040287b3d0f5dbab21c6ec6b66209fec5515c508f1144",
+    "LICENSE": "f8e5646c621956183ea63cf3be413caab5e34f42756f563d0316c9357b1f7bb2",
+    "NOTICE": "ab660777a1d517cf23f01d4fbbc398894fb1bb32d517db8d920bea9bb0d829ca",
+    "README.md": "c12b9c968e719e6969f71f7bba865efa01c0195242424f9327151eb99638d6d0",
+    "README.zh-CN.md": "05499e9031cf2acca798f3e0b36a279d88c4e6e4f654b3aaecd2a5c14a7ad040",
+    "docs/assets/scoutwright-hero-banner.png": "edd9e161113f543a2cbeaf8586cc77d3ff83ac5a3aec2592edab36f184343929",
+    "docs/assets/scoutwright-hero-banner.svg": "788bc9e07e3f4f236f86d1aae3b638e577bb3b776cd9e31621d72ebe60b73936",
+    "skill/scoutwright/LICENSE": "f8e5646c621956183ea63cf3be413caab5e34f42756f563d0316c9357b1f7bb2",
+    "skill/scoutwright/NOTICE": "ab660777a1d517cf23f01d4fbbc398894fb1bb32d517db8d920bea9bb0d829ca",
+    "skill/scoutwright/SKILL.md": "3b4c7ecd259715309625c2ee68076a845ae6730439bbf992821b19c2c092bbc7",
+    "skill/scoutwright/agents/openai.yaml": "148ccb13c24cee81cbdb852a0641c798ea12d7171d668b396c77b5cfcd6833b3",
+    "skill/scoutwright/references/scouting.md": "d50f368fa4986ce27713c03b00a9b231369b35cbe3898e844e65f63b328466cd"
+  }
+}

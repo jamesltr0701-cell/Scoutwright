@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scoutwright"
+  short_description: "Scout locations and test camera positions"
+  default_prompt: "Use $scoutwright to check whether the entrance and both sides of the exchange can be filmed from the same side of the axis."
